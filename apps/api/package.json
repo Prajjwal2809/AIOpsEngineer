@@ -1,0 +1,13 @@
+{
+  "name": "api",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@aiops/shared": "*",
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  }
+}
